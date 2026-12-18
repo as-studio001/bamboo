@@ -38,7 +38,7 @@ export function PartnerCatalog({
       <button type="button" aria-label={`${name}：${catalog.title}`} onClick={() => setOpen(true)} className="group relative block cursor-pointer transition-opacity hover:opacity-70">
         {children}
         {/* 滑鼠移到 LOGO 上的小提示（手機沒有滑鼠，不顯示） */}
-        <span className={LOGO_HINT}>點我看型錄</span>
+        <span className={LOGO_HINT}>{catalog.hint ?? "點我看型錄"}</span>
       </button>
       {open &&
         createPortal(
@@ -68,6 +68,27 @@ export function PartnerCatalog({
                 </div>
               )}
               <div className="min-h-0 flex-1 space-y-3 overflow-y-auto overscroll-contain bg-neutral-100 p-3 sm:p-6">
+                {catalog.text && (
+                  <div className="bg-white px-4 py-4 shadow-sm sm:px-6 sm:py-5">
+                    <p className={`font-serif-tc text-sm leading-loose whitespace-pre-line sm:text-base ${TEXT_PRIMARY}`}>{catalog.text}</p>
+                  </div>
+                )}
+                {catalog.posters && catalog.posters.length > 0 && (
+                  <div className="space-y-3">
+                    {catalog.posters.map((f, i) => (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img key={f} src={`${catalog.dir}/${f}`} alt={`${catalog.title} 海報 ${i + 1}`} loading="lazy" className="block h-auto w-full bg-white shadow-sm" />
+                    ))}
+                  </div>
+                )}
+                {catalog.photos && catalog.photos.length > 0 && (
+                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                    {catalog.photos.map((f, i) => (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img key={f} src={`${catalog.dir}/${f}`} alt={`${catalog.title} 施工照 ${i + 1}`} loading="lazy" className="block aspect-[3/2] h-auto w-full bg-white object-cover shadow-sm" />
+                    ))}
+                  </div>
+                )}
                 {pages.map((src, i) => (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img key={src} src={src} alt={`${catalog.title} 第 ${i + 1} 頁`} loading="lazy" width={1400} height={1980} className="block h-auto w-full bg-white shadow-sm" />

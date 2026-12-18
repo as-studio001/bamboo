@@ -472,6 +472,12 @@
           "tone": "bg-neutral-300",
           "caption": "封外牆版",
           "src": "/images/project-two/construction-1105-06.jpg"
+        },
+        {
+          "id": "project-two-construction-1218-01",
+          "tone": "bg-neutral-300",
+          "caption": "外牆塗刷水性染彩漆",
+          "src": "/images/project-two/construction-1218-01.jpg"
         }
       ]
     },
@@ -599,10 +605,14 @@
           "logo": "/images/partners/auro.svg",
           "url": "https://auro.com.tw/auro/tw",
           "catalog": {
-            "title": "AURO No.560 水性染彩漆",
-            "dir": "/images/partners/auro-catalog",
-            "count": 12,
-            "note": "喬和工程有限公司（德國 AURO 台灣總代理）\n本案採用 AURO No.560 水性染彩漆"
+            "title": "天然塗層保護",
+            "hint": "點我看更多",
+            "dir": "/images/partners/auro-info",
+            "count": 0,
+            "note": "喬和工程有限公司（德國 AURO 台灣總代理）\n本案採用 AURO No.560 水性染彩漆",
+            "text": "為保護及延長竹屋的使用時間，並兼顧地球的永續與保護，竹小屋由AURO團隊提供水性染彩漆，做為竹材的保護塗層。AURO No.560水性染彩漆，採用松樹、蓖麻的農業廢棄物製成，降低了石化合成樹酯的使用，減少環境污染並降低VOC的揮發，讓木材得到保護及良好的耐候性，也保留了木材獨特的紋理。植物性生態黏著劑不僅在耐濕磨性、遮蓋力具優異表現，更符合EN 71-3 「玩具標準」，竹小屋在健康與永續中耕耘，讓住的人安心，也為這片土地進一份心。",
+            "posters": ["poster-01.jpg", "poster-02.jpg"],
+            "photos": ["photo-01.jpg", "photo-02.jpg", "photo-03.jpg", "photo-04.jpg", "photo-05.jpg", "photo-06.jpg", "photo-07.jpg", "photo-08.jpg", "photo-09.jpg", "photo-10.jpg", "photo-11.jpg", "photo-12.jpg"]
           }
         }
       ]

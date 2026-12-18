@@ -105,5 +105,98 @@
       "poster": "/images/events/lecture-1106-03.jpg",
       "slides": []
     }
-  ]
+  ],
+  "results": {
+    "tab": "成果",
+    "label": "RESULTS",
+    "title": "活動成果",
+    "accent": "#b4541f",
+    "text": "11/5–11/29 斗六糖廠展出兩座竹小屋，並辦理三場系列講座。以下為講座報名、出席與現場問卷（27 份）的統計，問卷內容僅以統計與不具名方式呈現。",
+    "stats": [
+      { "value": "84", "unit": "人次", "label": "講座參與", "note": "報名 120 人・出席率 70%" },
+      { "value": "3", "unit": "場", "label": "系列講座", "note": "材料工法交流 1・導覽解說 2" },
+      { "value": "25", "unit": "天", "label": "實體展期", "note": "2 座竹小屋・斗六糖廠" },
+      { "value": "14", "unit": "人", "label": "有建造意願或想深入了解", "note": "21 人同意後續聯繫" }
+    ],
+    "charts": [
+      {
+        "title": "聽眾身分",
+        "note": "學生過半，具教育推廣價值",
+        "items": [
+          { "label": "學生", "value": 14 },
+          { "label": "建築設計從業者", "value": 5 },
+          { "label": "營造／施工從業者", "value": 2 },
+          { "label": "一般民眾", "value": 2 },
+          { "label": "教師／教育工作者", "value": 2 },
+          { "label": "屋主／地主・場域經營者", "value": 2 }
+        ]
+      },
+      {
+        "title": "對竹構建築的了解程度",
+        "note": "超過一半是第一次接觸或尚未深入了解",
+        "items": [
+          { "label": "第一次接觸", "value": 7 },
+          { "label": "有興趣，但尚未深入了解", "value": 8 },
+          { "label": "曾參觀或接觸相關案例", "value": 10 },
+          { "label": "具備相關專業或實務經驗", "value": 2 }
+        ]
+      },
+      {
+        "title": "實際建造竹小屋的需求",
+        "note": "8 人有建造意願，另 6 人想進一步了解",
+        "items": [
+          { "label": "對竹輕亭｜簇樂有興趣", "value": 4 },
+          { "label": "對一籌有興趣", "value": 2 },
+          { "label": "兩案都有興趣", "value": 1 },
+          { "label": "有需求，希望另案設計", "value": 1 },
+          { "label": "還不確定，想進一步了解", "value": 6 },
+          { "label": "目前沒有需求，但有興趣", "value": 13 }
+        ]
+      },
+      {
+        "title": "希望更深入了解的議題（可複選）",
+        "note": "除了竹建築本身，更在意蓋好之後的長期使用",
+        "items": [
+          { "label": "耐久性／維護保養", "value": 17 },
+          { "label": "建築法規與申請程序", "value": 15 },
+          { "label": "環境永續／低碳材料", "value": 14 },
+          { "label": "建造成本／預算", "value": 13 },
+          { "label": "結構安全性／耐震性能", "value": 13 },
+          { "label": "防水／防潮／防蟲", "value": 13 },
+          { "label": "外觀與設計美感", "value": 13 },
+          { "label": "機能與舒適性", "value": 12 }
+        ]
+      }
+    ],
+    "total": 27,
+    "quotes": [
+      "竹小屋的設計步驟網站讓我很驚豔，有點像在拼樂高的方式去搭竹小屋。",
+      "對於「竹」在建築裡的角色有了更立體的認識：以時間的維度切入工法的演進，以及材料本身特性的介紹。",
+      "實際透過簡報、照片了解設計過程、圖面、細部設計等等，收穫非常多。",
+      "現場的竹構裝置體驗、竹構的經驗與案例分享。",
+      "歸功現代力學，自然建築的可能性。"
+    ],
+    "questions": [
+      "竹小屋能不能蓋到二層以上？",
+      "戶外防腐要怎麼做比較好？",
+      "選址要考慮哪些條件：地形、風向、日照、整地或架高？",
+      "竹輕亭能不能作為農機停放或車棚使用？",
+      "原竹能不能與模組貨櫃屋結合？",
+      "未來可以在竹小屋辦小講座或手作體驗嗎？"
+    ],
+    "photos": [
+      "/images/events/results/photo-01.jpg",
+      "/images/events/results/photo-02.jpg",
+      "/images/events/results/photo-03.jpg",
+      "/images/events/results/photo-04.jpg",
+      "/images/events/results/photo-05.jpg",
+      "/images/events/results/photo-06.jpg",
+      "/images/events/results/photo-07.jpg",
+      "/images/events/results/photo-08.jpg",
+      "/images/events/results/photo-09.jpg",
+      "/images/events/results/photo-10.jpg",
+      "/images/events/results/photo-11.jpg",
+      "/images/events/results/photo-12.jpg"
+    ]
+  }
 }

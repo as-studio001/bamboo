@@ -39,7 +39,8 @@ export function EventsSection({ variant, id }: { variant: "screen" | "inline"; i
   }
 
   // （2026-10-20）網頁最尾端加上單位 LOGO 列：活動內容在上方置中，LOGO 列貼齊畫面底部，海報高度扣掉 LOGO 列，一個畫面放得下
-  const hasPartners = partnerGroups.some((g) => g.items.length);
+  // （2026-12-18）有「成果」畫面時，LOGO 列改放到成果畫面最底（網站最後一屏，見 ResultsScreen），這裡不再顯示
+  const hasPartners = partnerGroups.some((g) => g.items.length) && !exhibitionEvents.results;
   // （2026-11-05）有場次資料時，這個畫面可以往右滑：第一頁總覽，之後每場一頁（見 EventsSlider、LecturePanel）；
   // 上方多一列分頁，海報高度再扣掉那一列
   const lectures = exhibitionEvents.lectures ?? [];

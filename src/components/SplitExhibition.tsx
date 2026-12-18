@@ -9,6 +9,7 @@ import { PhotoStream } from "@/components/PhotoStream";
 import { ChapterMap } from "@/components/ChapterExtras";
 import { AdminAccessLink } from "@/components/AdminAccessLink";
 import { chapterLabel, navColor } from "@/lib/chapters";
+import { exhibitionEvents } from "@/lib/events";
 import { exhibitionScrollers, isPastCover } from "@/lib/coverReveal";
 import { PANEL_BG, TEXT_PRIMARY } from "@/components/theme";
 
@@ -397,6 +398,16 @@ function TopChapterNav({ projects }: { projects: [Project, Project] }) {
       <button onClick={goToEvents} className={`${labelClass} ${dimClass("events")}`} style={navStyle}>
         {chapterLabel("events")}
       </button>
+      {/* （2026-12-18）「成果」：捲到首頁最後一屏的活動成果畫面（ResultsScreen，id="results-screen"） */}
+      {exhibitionEvents.results && (
+        <button
+          onClick={() => document.getElementById("results-screen")?.scrollIntoView({ behavior: "smooth" })}
+          className={`${labelClass} ${dimClass("results")}`}
+          style={navStyle}
+        >
+          {exhibitionEvents.results.tab}
+        </button>
+      )}
     </div>
   );
 }

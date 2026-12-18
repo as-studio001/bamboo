@@ -39,6 +39,25 @@ export type ExhibitionEvents = {
   venueAddress?: string;
   signupUrl?: string; // 報名表單（各場次共用）
   lectures?: EventLecture[];
+  results?: EventResults;
+};
+
+// （2026-12-18）活動結束後的「成果」分頁（場次三後面）：大數字、問卷統計長條、不具名心得與提問、活動照片。
+// 問卷只放統計與不具名內容，姓名／Email 等個資一律不放進這份檔案。
+export type EventStat = { value: string; unit?: string; label: string; note?: string };
+export type EventChart = { title: string; note?: string; items: { label: string; value: number }[] };
+export type EventResults = {
+  tab: string;
+  label?: string;
+  title: string;
+  text?: string;
+  accent?: string; // 大數字的強調色（hex 色碼），留空就用一般文字色
+  stats?: EventStat[];
+  charts?: EventChart[];
+  total?: number; // 問卷總份數，長條旁的百分比用這個當分母
+  quotes?: string[];
+  questions?: string[];
+  photos?: string[];
 };
 
 export const exhibitionEvents: ExhibitionEvents = eventsData as ExhibitionEvents;

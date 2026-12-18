@@ -12,7 +12,9 @@ function toBridge(p: Project): BridgeProject {
     cover: homeCover(p)?.src,
   };
 }
-import { EventsSection } from "@/components/EventsSection";
+import { EventsSection, Partners } from "@/components/EventsSection";
+import { ResultsScreen } from "@/components/ResultsScreen";
+import { exhibitionEvents } from "@/lib/events";
 
 // 首頁現在是兩個滿版畫面疊在一起、用整頁捲動切換（見 (site)/layout.tsx 的 main）：
 // 先進「策展宣言」（CuratorialManifesto），向下捲動（或點宣言頁底部的捲動提示）才進到
@@ -32,6 +34,8 @@ export default function Home() {
       </div>
       {/* 第三個畫面：整個展覽共用的「活動」資訊，網頁最尾端，頂部選單「活動」捲到這裡 */}
       <EventsSection variant="screen" id="events-screen" />
+      {/* （2026-12-18）第四個畫面：活動成果（網站最後一屏，單位 LOGO 列也在這裡），頂部選單「成果」捲到這裡 */}
+      {exhibitionEvents.results && <ResultsScreen results={exhibitionEvents.results} id="results-screen" footer={<Partners />} />}
     </>
   );
 }

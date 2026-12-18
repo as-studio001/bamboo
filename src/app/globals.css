@@ -101,3 +101,16 @@ body {
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+/* （2026-12-18）首頁「成果」畫面的活動照片跑馬燈（見 ResultsScreen.tsx）：
+   照片接兩次，整條往左移一半剛好接回開頭；滑鼠移上去暫停；系統設定「減少動態」時不捲動 */
+@keyframes results-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-50% - 6px)); }
+}
+.results-marquee {
+  animation: results-marquee 70s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .results-marquee { animation: none; }
+}
